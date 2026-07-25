@@ -5,7 +5,7 @@
 <br/>
 
 Building **production-grade RAG systems**, **LLM-powered applications**,
-**Data Engineering with Apache Airflow DAGs**, and **scalable event-driven architectures**.
+**Data Engineering with Apache Airflow DAGs**, **scalable event-driven architectures** and **MERN stack applications**.
 
 <br/>
 
@@ -41,7 +41,7 @@ Designing Apache Airflow DAGs to orchestrate document ingestion, data transforma
 <td width="25%" valign="top">
 
 ## ⚡ Event-Driven Systems
-Distributed backend systems built using Kafka, asynchronous messaging and microservices.
+Distributed backend systems built using MERN stack, Kafka, asynchronous messaging and microservices.
 
 </td>
 </tr>
