@@ -4,8 +4,7 @@
 
 <br/>
 
-Building **production-grade RAG systems**, **LLM-powered applications**,
-**Data Engineering with Apache Airflow DAGs**, **scalable event-driven architectures** and **MERN stack applications**.
+Building **production-grade RAG systems**, **LLM-powered applications**, **scalable event-driven architectures** and **MERN stack applications**.
 
 <br/>
 
@@ -32,12 +31,7 @@ Retrieval, reranking and generation pipelines with grounded, citation-backed ans
 Reliable, scalable and production-ready AI applications powered by LLMs.
 
 </td>
-<td width="25%" valign="top">
 
-## ⚙️ Data Engineering
-Designing Apache Airflow DAGs to orchestrate document ingestion, data transformation, embedding pipelines and vector indexing.
-
-</td>
 <td width="25%" valign="top">
 
 ## ⚡ Event-Driven Systems
