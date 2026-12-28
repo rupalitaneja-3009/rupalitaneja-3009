@@ -54,13 +54,6 @@ Distributed backend systems built using MERN stack, Kafka, asynchronous messagin
   <img src="https://img.shields.io/badge/Pinecone-111111?style=for-the-badge" />
 </p>
 
-<p align="center"><strong>⚙️ Data Engineering & DAGs</strong></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/DAGs-00A8E8?style=for-the-badge" />
-</p>
-
 <p align="center"><strong>💻 Languages & Backend</strong></p>
 
 <p align="center">
@@ -91,10 +84,8 @@ Distributed backend systems built using MERN stack, Kafka, asynchronous messagin
 
 | Project | Description |
 |---------|-------------|
-| 🩺 **Medical RAG Assistant** | Production-grade Retrieval-Augmented Generation using AWS Bedrock, Pinecone, Airflow and NestJS with metadata-aware retrieval, reranking, citations and evaluation. |
+| 🩺 **Medical RAG Assistant** | Production-grade Retrieval-Augmented Generation using AWS Bedrock, Pinecone and NestJS with metadata-aware retrieval, reranking, citations and evaluation. |
 | ⚡ **Event Streaming Engine** | Kafka-powered event-driven notification platform built with NestJS, MongoDB, asynchronous messaging and WebSockets. |
-| 📄 **AI Document Processing Pipeline** | Apache Airflow DAG-based pipeline for document extraction, chunking, metadata enrichment, embedding generation and Pinecone indexing. |
-
 ---
 
 # 🎯 Currently Exploring
